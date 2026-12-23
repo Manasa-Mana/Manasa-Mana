@@ -47,7 +47,7 @@ and drug discovery.
 
 - **Bachelor of Pharmacy (BPharm)**
   - Acharya Nagarjuna University, India
-  - Distinction and University Medal
+  - Distinction and 'O' grade
 
 - Graduate Pharmacy Aptitude Test (GPAT) qualified
 
