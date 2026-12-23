@@ -1,102 +1,147 @@
 # Hi, I'm Manasa
 
-**Biomedical Sciences | Explainable AI | Computational Drug Discovery**
+**Biomedical Sciences | Research Data Analytics | Explainable AI |
+Computational Drug Discovery**
 
-I am a pharmacy and biomedical sciences graduate with an
-MSc in Drug Design and Biomedical Sciences from Edinburgh
-Napier University.
+## About Me
 
-My research interests lie at the intersection of biomedical
-sciences, computational drug design and trustworthy
-artificial intelligence.
+I am a pharmacy and biomedical sciences graduate with a
+professional background in biomedical research data analysis
+and clinical research.
 
-I am particularly interested in developing interpretable
-machine learning approaches to address biomedical problems,
-with an emphasis on scientific validity, reproducibility
-and predictive reliability.
+My academic background includes an MSc in Drug Design and
+Biomedical Sciences from Edinburgh Napier University, with
+research experience in molecular docking and computational
+drug design.
 
-## Academic Background
+I am developing expertise in artificial intelligence and
+machine learning for biomedical research, with a particular
+interest in interpretable, reproducible and scientifically
+validated computational approaches.
 
-- MSc Drug Design and Biomedical Sciences
-  — Edinburgh Napier University
-  — Distinction and University Medal
-- Bachelor of Pharmacy (BPharm)
-  — Distinction and University Medal
-- MSc research: Molecular docking of diflunisal derivatives
-  targeting COX-2
+## Professional Background
 
-## Research Projects
+My professional experience spans biomedical research data
+analysis, data curation, and clinical research, complemented
+by training in clinical data management.
 
-### Explainable AI for COX-2 Potency and Selectivity
+My areas of experience include:
 
-[View project](https://github.com/Manasa-Mana/explainable-ai-cox2-qsar)
+- Biomedical data analysis and standardisation
+- Data quality assessment and validation
+- Research data interpretation and reporting
+- Statistical analysis and data visualisation
+- SQL-based data analysis
+- Clinical research methodology and data integrity
+- Clinical data management processes and regulatory standards
 
-- Curated experimental bioactivity data from ChEMBL.
-- Developed QSAR models using 1,171 unique molecules.
-- Compared molecular descriptors and Morgan fingerprints.
-- Evaluated models using scaffold-based and document-based
-  validation.
-- Investigated activity cliffs, prediction reliability and
-  exploratory COX-2 selectivity.
+I aim to combine this experience with computational methods
+to investigate meaningful problems in biomedical research
+and drug discovery.
 
-### Explainable AI for Drug-Induced Liver Injury
+## Education and Academic Achievements
 
-- Investigated FDA DILIrank 2.0 data.
-- Generated molecular descriptors using RDKit.
-- Compared logistic regression and random forest models.
-- Applied scaffold-based validation, permutation importance
-  and SHAP explanations.
-- Examined model limitations and potential sources of error.
+- **MSc Drug Design and Biomedical Sciences**
+  - Edinburgh Napier University, UK
+  - Distinction and University Medal
+
+- **Bachelor of Pharmacy (BPharm)**
+  - Acharya Nagarjuna University, India
+  - Distinction and University Medal
+
+- Graduate Pharmacy Aptitude Test (GPAT) qualified
+
+## Research Portfolio
+
+### 1. Explainable AI for COX-2 Potency and Selectivity
+
+[View Repository](https://github.com/Manasa-Mana/explainable-ai-cox2-qsar)
+
+An exploratory QSAR study investigating COX-2 inhibitory
+potency, molecular structure–activity relationships and
+selectivity using experimentally reported ChEMBL data.
+
+- Curated a dataset of 1,171 unique molecular structures.
+- Generated molecular descriptors and Morgan fingerprints.
+- Compared seven machine learning model configurations.
+- Implemented scaffold-based and document-based validation.
+- Investigated activity cliffs and predictive reliability.
+- Conducted exploratory COX-1/COX-2 selectivity analysis.
+
+### 2. Explainable AI for Drug-Induced Liver Injury
+
+[View Repository](https://github.com/Manasa-Mana/explainable-ai-dili-prediction)
+
+An exploratory machine learning study investigating whether
+molecular properties can differentiate drug-induced liver
+injury concern classifications using FDA DILIrank 2.0.
+
+- Curated 277 unique molecular structures.
+- Generated physicochemical descriptors using RDKit.
+- Developed logistic regression and random forest models.
+- Implemented random and scaffold-based validation.
+- Applied SHAP and permutation importance.
+- Investigated prediction errors and model limitations.
+
+## Academic Research Experience
+
+### MSc Research — Computational Drug Design
+
+Investigated the molecular docking of diflunisal derivatives
+targeting COX-2, exploring predicted binding energies,
+inhibition constants and molecular interactions.
+
+Tools: AutoDock and VMD.
 
 ## Research Interests
 
-- AI for biomedical innovation
-- Machine learning for drug discovery
+- Artificial intelligence for biomedical innovation
+- Explainable machine learning
+- AI-driven drug discovery
 - Computational pharmacology and cheminformatics
-- Explainable and trustworthy AI
-- Molecular structure–activity relationships
+- Drug safety and predictive toxicology
 - Biomedical and clinical data science
+- Trustworthy and reproducible AI
 
 ## Technical Skills
 
-**Programming and data analysis:**  
-Python, pandas, NumPy, R, SQL, Excel
+| Area | Tools and Methods |
+|---|---|
+| Programming and analytics | Python, R, SQL, SAS, Excel |
+| Data analysis | pandas, NumPy, Power BI |
+| Machine learning | scikit-learn, regression, classification |
+| Explainable AI | SHAP, permutation importance |
+| Cheminformatics | RDKit, QSAR, molecular fingerprints |
+| Molecular modelling | AutoDock, VMD |
+| Model validation | Cross-validation, scaffold-based splitting |
+| Research workflow | Google Colab, Jupyter, Git, GitHub |
 
-**Machine learning:**  
-scikit-learn, regression, classification,
-cross-validation, SHAP
+## Certifications and Professional Development
 
-**Computational drug design:**  
-RDKit, AutoDock, VMD, molecular fingerprints,
-molecular docking
-
-**Research workflow:**  
-Google Colab, Jupyter Notebook, Git and GitHub
-
-## Professional Development
-
-- IBM AI/ML certification
-- Kaggle Intro to Machine Learning
+- IBM AI/ML certification (https://www.credly.com/badges/f8f18976-b62d-4122-9276-f5aee81e6fc3/public_url)
+- Kaggle Intro to Machine Learning (https://www.kaggle.com/learn/python/certificate)
+- Python (https://www.kaggle.com/learn/python/certificate)
 - ICH Good Clinical Practice (E6 R3)
-- Kaggle Python
-- SQL/R certifications
+- Base SAS knowledge, SQL, R
 
-## Research Approach
+## Research Interests
 
-I value transparent data curation, meaningful validation,
-interpretable predictions and honest reporting of model
-limitations.
+I am interested in developing computational approaches
+that are scientifically meaningful, interpretable and
+reproducible.
 
-My portfolio projects are exploratory computational studies,
-developed with AI-assisted coding and iterative analysis.
-They are intended for research and learning rather than
-clinical decision-making.
+My portfolio includes AI-assisted computational research
+projects using real biomedical datasets, with an emphasis
+on transparent methodology, realistic model validation and
+critical interpretation of results.
 
-I am interested in pursuing doctoral research at the
-intersection of artificial intelligence and biomedical
-innovation.
+These projects are exploratory research studies and are
+not intended for clinical decision-making.
 
+## Future Research Direction
 
----
-
-*Interested in applying computational and AI approaches to biomedical research and drug discovery.*
+I aspire to pursue doctoral research at the intersection
+of artificial intelligence, biomedical sciences and
+computational drug discovery, contributing to the
+development of trustworthy AI approaches for addressing
+biomedical research challenges.
