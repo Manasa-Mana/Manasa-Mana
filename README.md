@@ -1,37 +1,101 @@
-# Hi, I'm Manasa 
+# Hi, I'm Manasa
 
-I have a background in pharmacy, biomedical sciences, clinical research, and clinical data management. I completed my MSc in Drug Design and Biomedical Sciences at Edinburgh Napier University, where I developed an interest in computational approaches to biomedical research.
+**Biomedical Sciences | Explainable AI | Computational Drug Discovery**
 
-##  Research Interests
+I am a pharmacy and biomedical sciences graduate with an
+MSc in Drug Design and Biomedical Sciences from Edinburgh
+Napier University.
 
-- Artificial Intelligence in Biomedical Research
-- Machine Learning for Drug Discovery
-- Computational Drug Design
-- Biomedical and Clinical Data
-- Responsible AI in Healthcare
+My research interests lie at the intersection of biomedical
+sciences, computational drug design and trustworthy
+artificial intelligence.
 
-##  Currently Learning
+I am particularly interested in developing interpretable
+machine learning approaches to address biomedical problems,
+with an emphasis on scientific validity, reproducibility
+and predictive reliability.
 
-- Python for biomedical data analysis
-- Machine learning fundamentals
-- Data analysis and visualisation
-- Git and GitHub
+## Academic Background
 
-##  Current Project
-
-I am currently developing a machine learning project exploring the prediction of **COX-2 inhibitory activity using molecular and bioactivity data**.
-
-The project will combine my background in drug design with my developing skills in Python and machine learning.
-
-##  Background
-
-- MSc Drug Design & Biomedical Sciences — Edinburgh Napier University
+- MSc Drug Design and Biomedical Sciences
+  — Edinburgh Napier University
+  — Distinction and University Medal
 - Bachelor of Pharmacy (BPharm)
-- Experience in clinical research and clinical data management
+  — Distinction and University Medal
+- MSc research: Molecular docking of diflunisal derivatives
+  targeting COX-2
 
-##  Tools & Technologies
+## Research Projects
 
-Python | R | SQL | SAS | Excel | Git/GitHub
+### Explainable AI for COX-2 Potency and Selectivity
+
+[View project](https://github.com/Manasa-Mana/explainable-ai-cox2-qsar)
+
+- Curated experimental bioactivity data from ChEMBL.
+- Developed QSAR models using 1,171 unique molecules.
+- Compared molecular descriptors and Morgan fingerprints.
+- Evaluated models using scaffold-based and document-based
+  validation.
+- Investigated activity cliffs, prediction reliability and
+  exploratory COX-2 selectivity.
+
+### Explainable AI for Drug-Induced Liver Injury
+
+- Investigated FDA DILIrank 2.0 data.
+- Generated molecular descriptors using RDKit.
+- Compared logistic regression and random forest models.
+- Applied scaffold-based validation, permutation importance
+  and SHAP explanations.
+- Examined model limitations and potential sources of error.
+
+## Research Interests
+
+- AI for biomedical innovation
+- Machine learning for drug discovery
+- Computational pharmacology and cheminformatics
+- Explainable and trustworthy AI
+- Molecular structure–activity relationships
+- Biomedical and clinical data science
+
+## Technical Skills
+
+**Programming and data analysis:**  
+Python, pandas, NumPy, R, SQL, Excel
+
+**Machine learning:**  
+scikit-learn, regression, classification,
+cross-validation, SHAP
+
+**Computational drug design:**  
+RDKit, AutoDock, VMD, molecular fingerprints,
+molecular docking
+
+**Research workflow:**  
+Google Colab, Jupyter Notebook, Git and GitHub
+
+## Professional Development
+
+- IBM AI/ML certification
+- Kaggle Intro to Machine Learning
+- ICH Good Clinical Practice (E6 R3)
+- Kaggle Python
+- SQL/R certifications
+
+## Research Approach
+
+I value transparent data curation, meaningful validation,
+interpretable predictions and honest reporting of model
+limitations.
+
+My portfolio projects are exploratory computational studies,
+developed with AI-assisted coding and iterative analysis.
+They are intended for research and learning rather than
+clinical decision-making.
+
+I am interested in pursuing doctoral research at the
+intersection of artificial intelligence and biomedical
+innovation.
+
 
 ---
 
