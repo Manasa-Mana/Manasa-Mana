@@ -75,13 +75,23 @@ selectivity using experimentally reported ChEMBL data.
 An exploratory machine learning study investigating whether
 molecular properties can differentiate drug-induced liver
 injury concern classifications using FDA DILIrank 2.0.
-
 - Curated 277 unique molecular structures.
 - Generated physicochemical descriptors using RDKit.
 - Developed logistic regression and random forest models.
 - Implemented random and scaffold-based validation.
 - Applied SHAP and permutation importance.
 - Investigated prediction errors and model limitations.
+
+### 3. Trustworthy and Explainable Machine Learning for CKD Classification
+(https://github.com/Manasa-Mana/trustworthy-ai-ckd-classification)
+ - Investigated clinical missingness, imputation strategies and machine
+   learning reliability using 400 publicly available clinical records.
+- Compared ten model configurations and conducted 810 model-level
+ evaluations under original and simulated missing-data conditions.
+- Applied SHAP, permutation importance, calibration assessment
+  and individual prediction failure analysis to investigate potential shortcut learning and model sensitivity.
+- Documented experimental results, scientific limitations and
+  reproducibility checks through a public GitHub repository. 
 
 ## Academic Research Experience
 
