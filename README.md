@@ -119,12 +119,12 @@ Tools: AutoDock and VMD.
 ## Certifications and Professional Development
 
 - IBM AI/ML certification (https://www.credly.com/badges/f8f18976-b62d-4122-9276-f5aee81e6fc3/public_url)
-- Kaggle Intro to Machine Learning (https://www.kaggle.com/learn/python/certificate)
-- Python (https://www.kaggle.com/learn/python/certificate)
+- Kaggle Intro to Machine Learning (https://www.kaggle.com/learn/certification/USERNAME/intro-to-machine-learning)
+- Python (https://www.kaggle.com/learn/certification/USERNAME/python))
 - ICH Good Clinical Practice (E6 R3)
 - Base SAS knowledge, SQL, R
 
-## Research Interests
+## Research Approach
 
 I am interested in developing computational approaches
 that are scientifically meaningful, interpretable and
